@@ -51,25 +51,42 @@ Parâmetros:
 
 * **PageView:** É necessário para implementar uma lista rolável que mostra as imagens em forma de lista.
 
-Parâmetros: 
+**Parâmetros:** 
 
-itemCount: Numero de imagnes dentro do carrossel.
+**itemCount:** Numero de imagnes dentro do carrossel.
 
-pageSnapping: Para tornar um carrossel infinito.
+**pageSnapping:** Para tornar um carrossel infinito.
 
-controller: Permite manipular qual página está visível em um PageView
+**controller:** Permite manipular qual página está visível em um PageView
 
-onPageChanged: Retorna os valores que forem alterados.
+**onPageChanged:** Retorna os valores que forem alterados.
 
-setState: Assinatura para os retornos de informações.
+**setState:** Assinatura para os retornos de informações.
 
-activePage: 
+**activePage:** 
 
 
 * **itemBuilder:** Chamado quando o botão é pressionado para mostrar as outras imagens.
 
-margin: Margem ao redor do conteúdo do carrossel
+**Parâmetros:** 
 
-child: As imagnes do carrossel
+**margin:** Margem ao redor do conteúdo do carrossel
+
+**child:** As imagnes do carrossel
 
 
+## Menu
+
+* **ButtonBar:** Para criar o menu.
+
+**Parâmetros:** 
+
+alignment:
+
+buttonHeight:
+
+buttonMinWidth:
+
+buttonPadding:
+
+children
