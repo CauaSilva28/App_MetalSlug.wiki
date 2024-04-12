@@ -35,26 +35,41 @@ A tela de dicas usará os mesmos widgets que a tela inicial (Text, Image, Bottom
 
 * **Text:** Usado para exibir texto formatado na tela. Ele permite personalizar várias propriedades do texto, como fonte, tamanho, cor e alinhamento.
 
+# Carrossel
+
 * **Image:** É usado para exibir imagens na interface do aplicativo. Ele suporta diferentes formatos de imagem, como PNG, JPEG, GIF e outros.
 
 Parâmetros:
 
+**Image.asset:** Isso abre uma imagem que está no diretório do projeto
 
+**Alignment:** Para alinhar a imagem dentro de seus limites.
+
+**Height:** Da a altura da imagem em pixeis.
+
+**Width:** Da a largura da imagem em pixeis.
 
 * **PageView:** É necessário para implementar uma lista rolável que mostra as imagens em forma de lista.
 
 Parâmetros: 
 
-itemCount: 
+itemCount: Numero de imagnes dentro do carrossel.
 
-pageSnapping:
+pageSnapping: Para tornar um carrossel infinito.
 
-controller:
+controller: Permite manipular qual página está visível em um PageView
 
-itemBuilder:
+onPageChanged: Retorna os valores que forem alterados.
 
-margin:
+setState: Assinatura para os retornos de informações.
 
-child:
+activePage: 
 
-Image.asset: Isso abre uma imagem que está no diretório do projeto
+
+* **itemBuilder:** Chamado quando o botão é pressionado para mostrar as outras imagens.
+
+margin: Margem ao redor do conteúdo do carrossel
+
+child: As imagnes do carrossel
+
+
