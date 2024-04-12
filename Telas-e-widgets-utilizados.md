@@ -36,3 +36,25 @@ A tela de dicas usará os mesmos widgets que a tela inicial (Text, Image, Bottom
 * **Text:** Usado para exibir texto formatado na tela. Ele permite personalizar várias propriedades do texto, como fonte, tamanho, cor e alinhamento.
 
 * **Image:** É usado para exibir imagens na interface do aplicativo. Ele suporta diferentes formatos de imagem, como PNG, JPEG, GIF e outros.
+
+Parâmetros:
+
+
+
+* **PageView:** É necessário para implementar uma lista rolável que mostra as imagens em forma de lista.
+
+Parâmetros: 
+
+itemCount: 
+
+pageSnapping:
+
+controller:
+
+itemBuilder:
+
+margin:
+
+child:
+
+Image.asset: Isso abre uma imagem que está no diretório do projeto
