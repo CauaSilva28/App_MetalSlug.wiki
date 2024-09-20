@@ -1,5 +1,5 @@
 # Explicação da tela personagens no aplicativo
-É uma tela composta por um título, uma imagem do personagem e seu nome. A imagem possui um sistema de carrosel, e a cada vez que é rolado para o lado, ela é trocada junto com o nome do personagem que tem logo abaixo. Ao clicar na imagem, o usuário será direcionado para outra tela, a que descreve o personagem.
+É uma tela composta por um título, uma imagem do personagem e seu nome. A imagem possui um sistema de carrosel, e a cada vez que é rolado para o lado, ela é trocada junto com o nome que tem logo abaixo. Ao clicar na imagem, o usuário será direcionado para outra tela, a que descreve o personagem.
 
 ```Dart
 
