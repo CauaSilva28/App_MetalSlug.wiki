@@ -212,7 +212,7 @@ class DetalhesPersonagemPage extends StatelessWidget {
 
 ```
 
-Essa é a segunda tela, contendo a descrição e um gif do personagem. Ela abre quando o usuário clica na imagem do personagem no carrosel. Nessa tela é utilizada a mesma lógica da outra. 
+Essa é a segunda tela, contendo a descrição e um gif do personagem. Ela abre quando o usuário clica na imagem do personagem no carrosel. Nessa tela é utilizada a mesma lógica da outra, porém, possui uma AppBar com o nome do personagem e uma seta responsável por voltar para a primeira tela. 
 
 ![tela2personagens](https://github.com/user-attachments/assets/c520643d-2c8c-4fd6-b74b-c24a551539ff)
 
