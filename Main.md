@@ -6,6 +6,13 @@ O desenvolvimento do aplicativo foi realizado no flutter com a linguagem dart, a
 <p>Esse arquivo possui a parte geral do aplicativo, o que irá aparecer em todas as telas. São eles: a barra de navegação e a imagem de fundo.</p>
 
 ```Dart
+class MyApp extends StatefulWidget {
+  const MyApp({super.key});
+
+  @override
+  _MyAppState createState() => _MyAppState();
+}
+
 class _MyAppState extends State<MyApp> {
   int _selectedIndex = 0;
 
@@ -18,13 +25,15 @@ class _MyAppState extends State<MyApp> {
   Widget _getPage(int index) {
     switch (index) {
       case 0:
-        return SobrePage();
+        return const SobrePage();
       case 1:
-        return PersonagensPage();
+        return const PersonagensPage();
       case 2:
-        return PoderesPage();
+        return const InimigosPage();
       case 3:
-        return DicasPage();
+        return const PoderesPage();
+      case 4:
+        return const Fasespage();
       default:
         return Container(); // Página vazia por padrão
     }
@@ -40,9 +49,9 @@ Widget build(BuildContext context) {
           children: [
             // Container com a imagem de fundo
             Container(
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                 image: DecorationImage(
-                  image: NetworkImage('img/fundo.jpg'),
+                  image: AssetImage('img/fundo.jpg'),
                   fit: BoxFit.cover,
                 ),
               ),
@@ -57,35 +66,40 @@ Widget build(BuildContext context) {
               child: Container(
                 color: Colors.black.withOpacity(0.8),
                 child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 8.0, vertical: 15),
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 8.0, vertical: 15),
                   child: GNav(
                     backgroundColor: Colors.transparent,
-                    color: Color.fromARGB(255, 179, 2, 2),
-                    activeColor: Color.fromARGB(255, 179, 2, 2),
-                    tabBackgroundColor: Color.fromARGB(92, 27, 0, 0),
+                    color: const Color.fromARGB(255, 179, 2, 2),
+                    activeColor: const Color.fromARGB(255, 179, 2, 2),
+                    tabBackgroundColor: const Color.fromARGB(92, 27, 0, 0),
                     gap: 8,
                     onTabChange: (index) {
                       setState(() {
                         _selectedIndex = index;
                       });
                     },
-                    padding: EdgeInsets.all(8),
-                    tabs: [
+                    padding: const EdgeInsets.all(8),
+                    tabs: const [
                       GButton(
-                        icon: Icons.book,
-                        text: 'Sobre',
+                        icon: Icons.home,
+                        text: 'Home',
                       ),
                       GButton(
                         icon: Icons.person_4_sharp,
                         text: 'Personagens',
                       ),
                       GButton(
-                        icon: Icons.bookmark,
-                        text: 'Poderes',
+                        icon: Icons.person_3,
+                        text: 'Inimigos',
                       ),
                       GButton(
-                        icon: Icons.question_answer,
-                        text: 'Dicas',
+                        icon: Icons.flash_on_sharp,
+                        text: 'Armas',
+                      ),
+                      GButton(
+                        icon: Icons.wysiwyg_rounded,
+                        text: 'Fases',
                       ),
                     ],
                   ),
